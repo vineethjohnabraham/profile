@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VJ Profile | Enterprise Leadership Dashboard</title>
+    <meta
+      name="description"
+      content="Enterprise-style profile page for VJ with dashboard metrics, a motion timeline, company logos, and leadership highlights."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <div class="ambient ambient-left"></div>
+      <div class="ambient ambient-right"></div>
+
+      <header class="hero">
+        <div class="hero-copy">
+          <h1>VJ - Vineeth John</h1>
+          <p class="hero-subtitle">
+            VJ brings more than two decades of experience in innovation, product development, and
+            technology leadership. Having held senior leadership roles at Microsoft, Salesforce,
+            Swiss Re, Dell, and Reso, he combines deep industry expertise with a passion for
+            fostering innovation, entrepreneurship, and emerging technologies.
+          </p>
+        </div>
+
+        <aside class="hero-panel">
+          <div class="portrait-card">
+            <img src="VJ.png" alt="Portrait of VJ" />
+          </div>
+        </aside>
+      </header>
+
+      <main>
+        <section class="dashboard-section">
+          <div class="section-heading">
+            <h2>Leadership at a glance</h2>
+          </div>
+
+          <div class="metrics-grid">
+            <article class="metric-card accent-indigo">
+              <span class="metric-label">Experience</span>
+              <strong>20+ years</strong>
+              <p>Deep leadership experience across technology, innovation, and operations.</p>
+            </article>
+            <article class="metric-card accent-cyan">
+              <span class="metric-label">Global enterprises</span>
+              <strong>6</strong>
+              <p>Delivered across major organizations and large-scale operating environments.</p>
+            </article>
+            <article class="metric-card accent-emerald">
+              <span class="metric-label">Team managed</span>
+              <strong>750+</strong>
+              <p>Built, guided, and scaled multi-disciplinary teams.</p>
+            </article>
+            <article class="metric-card accent-gold">
+              <span class="metric-label">Senior leaders worked with</span>
+              <strong>60+</strong>
+              <p>Cross-functional leadership collaboration and stakeholder management.</p>
+            </article>
+            <article class="metric-card accent-rose">
+              <span class="metric-label">Revenue managed</span>
+              <strong>500k USD</strong>
+              <p>Operational ownership with commercial accountability.</p>
+            </article>
+            <article class="metric-card accent-slate">
+              <span class="metric-label">CoE built</span>
+              <strong>1</strong>
+              <p>Established a center of excellence scaling 100+ employees.</p>
+            </article>
+            <article class="metric-card accent-blue">
+              <span class="metric-label">Patents filed</span>
+              <strong>29</strong>
+              <p>Innovation footprint across products, methods, and business outcomes.</p>
+            </article>
+            <article class="metric-card accent-violet">
+              <span class="metric-label">Books authored</span>
+              <strong>13</strong>
+              <p>Published thinking across leadership, execution, and knowledge building.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="timeline" class="timeline-section">
+          <div class="timeline-layout">
+            <div class="timeline-rail">
+              <div class="timeline-graph" id="timelineGraph" aria-label="Experience timeline"></div>
+              <div class="timeline-clouds" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-summary" id="experienceSummary" aria-live="polite">
+            <h3 id="detailTitle">Loading...</h3>
+            <p id="detailCompany"></p>
+            <p id="detailYears"></p>
+            <p id="detailSubtitlePrimary" class="detail-subtitle"></p>
+            <p id="detailSubtitleSecondary" class="detail-subtitle"></p>
+            <p id="detailSummary"></p>
+
+            <h4 id="detailListTitle" class="detail-metrics-title"></h4>
+            <ul id="detailList"></ul>
+            <div id="detailIconHighlights" class="detail-icon-highlights" aria-label="Key highlights"></div>
+            <div id="detailBootcamp" class="detail-bootcamp" aria-label="Bootcamps"></div>
+
+            <h4 id="detailTpilTitle" class="detail-metrics-title"></h4>
+            <div id="detailTpil" class="detail-tpil" aria-label="TPIL framework"></div>
+
+            <h4 id="detailEnablementTitle" class="detail-metrics-title"></h4>
+            <p id="detailEnablementSubtitle" class="detail-learning-subtitle"></p>
+            <div id="detailEnablementGrid" class="detail-enablement-grid" aria-label="Enablement and capability building"></div>
+
+            <h4 id="detailMetricsTitle" class="detail-metrics-title"></h4>
+            <div id="detailMetrics" class="detail-metrics" aria-label="Progress metrics"></div>
+
+            <h4 id="detailResoFrameworkTitle" class="detail-metrics-title"></h4>
+            <div id="detailResoFramework" class="detail-reso-framework" aria-label="Reso Innovation Framework"></div>
+
+            <h4 id="detailResoToolsTitle" class="detail-metrics-title"></h4>
+            <p id="detailResoToolsSubtitle" class="detail-learning-subtitle"></p>
+            <div id="detailResoTools" class="detail-reso-tools" aria-label="Tools, Incubation and Optimization"></div>
+
+            <h4 id="detailPartnerEnablementTitle" class="detail-metrics-title"></h4>
+            <div id="detailPartnerEnablement" class="detail-partner-enablement" aria-label="Partner enablement model"></div>
+
+            <h4 id="detailPricingTitle" class="detail-metrics-title"></h4>
+            <div id="detailPricing" class="detail-pricing" aria-label="Pricing model"></div>
+
+            <h4 id="detailRevenueTitle" class="detail-metrics-title"></h4>
+            <div id="detailRevenue" class="detail-revenue" aria-label="Revenue forecast"></div>
+
+            <h4 id="detailExternalTitle" class="detail-metrics-title"></h4>
+            <div id="detailExternal" class="detail-external-grid" aria-label="External engagements"></div>
+            <p id="detailCountries" class="detail-countries"></p>
+
+            <h4 id="detailLearningTitle" class="detail-metrics-title"></h4>
+            <p id="detailLearningSubtitle" class="detail-learning-subtitle"></p>
+            <div id="detailLearningPrograms" class="detail-learning-grid" aria-label="Learning programs"></div>
+
+            <h4 id="detailStrategyTitle" class="detail-metrics-title"></h4>
+            <div id="detailStrategy" class="detail-strategy-card" aria-label="Learning strategy"></div>
+
+            <h4 id="detailEventsTitle" class="detail-metrics-title"></h4>
+            <div id="detailEvents" class="detail-events" aria-label="Regular events and activities"></div>
+
+            <h4 id="detailGalleryTitle" class="detail-metrics-title"></h4>
+            <div id="detailGallery" class="detail-gallery-grid" aria-label="Experience gallery"></div>
+          </div>
+        </section>
+
+        <section class="organizations-section" id="companies">
+          <div class="logo-strip" id="orgGrid" aria-label="Company logos"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
